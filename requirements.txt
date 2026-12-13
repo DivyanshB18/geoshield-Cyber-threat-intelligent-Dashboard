@@ -5,4 +5,5 @@ geopy
 requests
 pandas
 plotly
-python-telegram-bot
+feedparser
+pywhatkit
